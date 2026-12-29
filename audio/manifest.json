@@ -1,0 +1,28 @@
+{
+ "sfx": [
+  "toggle1",
+  "toggle2",
+  "toggle3",
+  "flow1",
+  "flow2",
+  "fill1",
+  "fill2",
+  "over1",
+  "spill1",
+  "spill2",
+  "refuse1",
+  "stuck1",
+  "win",
+  "undo1",
+  "undo2",
+  "restart1",
+  "hint1",
+  "star",
+  "coin1",
+  "tap1",
+  "tap2",
+  "open"
+ ],
+ "music": "music",
+ "music_s": 99.45
+}
